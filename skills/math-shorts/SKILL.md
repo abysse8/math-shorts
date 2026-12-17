@@ -9,6 +9,7 @@ Each film makes **one claim and shows why it is true**. A beautiful picture with
 mechanism that forces it, and a payoff.
 
 Read `look.md` beside this file before designing a film. `starter/` holds a working film to copy.
+For a film in 3D, with surfaces, particles or shaders, read `atelier.md` and copy `atelier/f_modele.py` instead.
 
 ## Before the first film
 

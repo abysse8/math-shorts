@@ -9,6 +9,10 @@ exercises and make your own.
 *The example film in `starter/`: slide the top corner of a triangle and its area never changes, because a deck of cards can slide without any card
 changing size.*
 
+![Contact sheet of the 3D model film](docs/atelier-sheet.jpg)
+
+*The model film in `atelier/`: roll a sheet of paper and no length on it changes.*
+
 ## What is in it
 
 | Path | What |
@@ -16,6 +20,8 @@ changing size.*
 | `skills/math-shorts/SKILL.md` | How to go from a claim to a checked, reviewed film |
 | `skills/math-shorts/look.md` | Finding a subject, what makes a film good, colours, beats |
 | `skills/math-shorts/starter/` | A small Manim kit, a complete example film, its check script, a contact-sheet tool |
+| `skills/math-shorts/atelier.md`, `atelier/` | A small 3D engine with glow, surfaces, particles and shaders, and a model film |
+| `claude-instructions/CLAUDE.md` | The general working agreement the author gives Claude, without its private parts |
 | `skills/needham-exercises/` | Companion skill: films that solve a textbook exercise by simulation first, with `exsim.py` |
 
 ## Path 1: bring your own agent
@@ -27,7 +33,8 @@ You need an agent that can read files and run commands (Claude Code or an equiva
   [TeX Live](https://tug.org/texlive/) on Linux, [MacTeX](https://tug.org/mactex/) on macOS
 - **ffmpeg** and `ffprobe` on the PATH
 
-Tested on Windows 11 with Python 3.12, MiKTeX and ffmpeg. Linux and macOS are not tested yet.
+The starter kit is tested on Windows 11 with Python 3.12, MiKTeX and ffmpeg. The 3D engine needs a few more packages and the Lato font (see
+`skills/math-shorts/atelier.md`); it is tested on Linux, and its contact sheet on Windows with an Intel chip. macOS is not tested.
 
 Install the skills (bash, or Git Bash on Windows):
 
@@ -52,6 +59,9 @@ Then open your own project and ask, for example:
 
 > Use math-shorts. My source is `notes/chapter-4.pdf`. Propose three claims that would make a film, with the hidden shape, the mechanism and the
 > number to show for each.
+
+`claude-instructions/CLAUDE.md` is optional and is not needed by the skills. To use it, read it, change it to suit you, and merge it into your own
+`~/.claude/CLAUDE.md` or a project's `CLAUDE.md`.
 
 Use sources you have the right to use. The skill restates ideas in its own words and draws its own pictures; it never publishes a book's text or
 figures.
@@ -91,8 +101,7 @@ as a render farm or a common film queue.
 
 ## What is not in it
 
-This is a public edition of a private working skill. The posting tools, accounts, schedules, voice work and a newer custom 3D engine used for some
-recent films are not included. Their general lessons are in `look.md`.
+This is a public edition of a private working skill. The posting tools, accounts, schedules and voice work are not included.
 
 ## Licence
 
